@@ -1,0 +1,6 @@
+3 WWW
+NO
+2 LW
+YES
+4 WLLW
+YES
