@@ -5,11 +5,24 @@ using ll = long long;
 multiset<pair<ll, ll>>rows[100100];
 multiset < pair<ll, ll>colums[100100];
 
+void freeze(int x, int y) {
+	//erase the point y form row[x]
+
+	//erase the point x from cols[y]
+}
+
+void move (int x, int y, char ch) {
+
+
+}
 void solve() {
 	//code here
 	int n, m; cin >> n >> m;
 	for (int i = 1; i <= n; i++) {
-		r
+		rows[i].insert({1, m});
+	}
+	for (int i = 1; i <= m; i++) {
+		cols[i].insert({1, n});
 	}
 }
 

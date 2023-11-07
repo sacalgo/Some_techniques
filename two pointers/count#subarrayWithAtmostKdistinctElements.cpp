@@ -38,8 +38,8 @@ void solve() {
 	int head = -1;
 	int tail = 0;
 
-	whiile(tail < n) {
-		while (head + 1 < n && ((cntDistinct < k and freq[arr[head + 1] == 0]) || (cntDistinct <= k and freq[arr[head + 1]] > 0))) {
+	while (tail < n) {
+		while (head + 1 < n && ((cntDistinct < k and freq[arr[head + 1]] == 0) || (cntDistinct <= k and freq[arr[head + 1]] > 0))) {
 
 			head++;
 			insert(arr[head]);
@@ -56,7 +56,7 @@ void solve() {
 	}
 
 
-	coutt << ans << endl;
+	cout << ans << endl;
 }
 
 int main() {
