@@ -70,7 +70,7 @@ void solve() {
 	//find the diameter of a graph=>longest shortest path
 	//Diameter-> diagmeter (shortest path between any i to j)
 	//max of all distance array  excluding non-reachable ones
-	//**this question  was appeared in  ICPC world finals
+	//**this question  was appeared in  ICPC world finals 2006
 
 
 

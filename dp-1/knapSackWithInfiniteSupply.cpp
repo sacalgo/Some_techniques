@@ -2,7 +2,7 @@
 using namespace std;
 #define ll long long int
 
-int n;
+int n, W;
 int w[1001];
 int p[1001];
 
@@ -34,8 +34,9 @@ int dp(int i, int curW) {
 void solve() {
 
 	memset(memo, -1, sizeof(memo));
-	cin >> n >> w;
-	for (int i1i < n; i++) {
+
+	cin >> n >> W;
+	for (int i = 0; i < n; i++) {
 		cin >> w[i] >> p[i];
 	}
 	int ans = 0;
