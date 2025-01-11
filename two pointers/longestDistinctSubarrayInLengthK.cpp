@@ -6,7 +6,6 @@ using namespace std;
 //maintain no. of distints in an array of O(10^6)
 int cntDistinct = 0;
 int freq[1000100];
-
 void insert(int x) {
 	freq[x]++;
 	if (freq[x] == 1) {
@@ -19,10 +18,8 @@ void remove(int x) {
 		cntDistinct--;
 	}
 }
-
 int n, k;
 vector<int>arr;
-
 void solve() {
 	cin >> n >> k;
 	arr.resize(n);
@@ -47,8 +44,7 @@ void solve() {
 			tail++;
 		}
 	}
-
-	coutt << ans << endl;
+	cout << ans << endl;
 }
 
 int main() {

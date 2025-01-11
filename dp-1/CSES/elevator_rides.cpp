@@ -16,20 +16,17 @@ int a[21];
 
 //check test cases
 void solve() {
+
+
 	//code here
 	cin >> n >> x;
 	for (int i = 0; i < n; i++) {
 		cin >> a[i];
 	}
-	for (int i = 0; i <= n; i++) {
-		for (int j = 0; j < (1 << n); j++) {
-			dp[i][j][0] = 1;
-			dp[i][j][1] = 0;
-		}
-	}
+
 	dp[0][0][0] = 0, dp[0][0][1] = 0;
 	for (int mask = 1; mask < (1 << n); mask++) {
-		int temp = INT_MAX;
+		int wt = INT_MAX, st = INT_MAX;
 		for (int i = 0; i < n; i++) {
 			if ((1 << i)&mask) {
 				int temp_mask = (1 << i)^mask;
@@ -41,6 +38,7 @@ void solve() {
 				}
 			}
 		}
+		dp[mask] = 0;
 	}
 	for (int i = 0; i <= n; i++) {
 		for (int j = 0; j < (1 << n); j++) {

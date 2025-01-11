@@ -8,6 +8,12 @@ using namespace std;
 int n, k;
 int arr[100100];
 
+
+//number of zeros idea
+int numzero(int l, int r) {
+	int ans = (r - l + 1) - (p[r] - (l > 0 ? p[l - 1] : 0));
+}
+
 int check(int x) {
 	int need = 0;
 	for (int i = 1; i < n; i++) {

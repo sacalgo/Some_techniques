@@ -37,6 +37,8 @@ void solve() {
 	long long ans = 0;
 	int head = -1;
 	int tail = 0;
+	//=> head=-1,
+	// [0, 1, 2, 3, 4, 5, 6, 7]
 
 	while (tail < n) {
 		while (head + 1 < n && ((cntDistinct < k and freq[arr[head + 1]] == 0) || (cntDistinct <= k and freq[arr[head + 1]] > 0))) {
