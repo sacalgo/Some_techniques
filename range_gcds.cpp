@@ -15,6 +15,10 @@ int n , q;
 int table[100005][16 + 1]; //2^16=> 1e5
 int k = 16;
 int arr[100005];
+int gcd(int a, int b){
+	if(a==0 or b==0) return a+b; 
+	return gcd(b, a%b);
+}
 
 void builTable() {
 	for (int i = 0; i < n; i++) {
@@ -22,19 +26,19 @@ void builTable() {
 	}
 	for (int j = 1; j <= k; j++) {
 		for (int i = 0; i + (1 << j) <= n; i++) {
-			table[i][j] = __gcd(table[i][j - 1], table[i + (1 << (j - 1))][j - 1]);
+			table[i][j] = gcd(table[i][j - 1], table[i + (1 << (j - 1))][j - 1]);
 		}
 	}
 }
 int query(int l, int r) {
-	int gcd = 0;
+	int gcd1= 0;
 	for (int i = k; i >= 0; i--) {
 		if (l + (1 << i) - 1 <= r) {
-			gcd = __gcd(gcd, table[l][i]);
+			gcd1= gcd(gcd1, table[l][i]);
 			l = l + (1 << i);
 		}
 	}
-	return gcd;
+	return gcd1;
 }
 //check test cases
 void solve() {

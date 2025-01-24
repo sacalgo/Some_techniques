@@ -1,3 +1,1 @@
-Cycle present
-2 3 4 5 
-Cycle contains: 4 Nodes
+1 4

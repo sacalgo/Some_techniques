@@ -36,12 +36,11 @@ void solve() {
 		}
 		ans = max(ans, head - tail + 1);
 		// ans+=head-tail+1;//count of subarrays with k distinct elements
-		if (head < tail) {
-			tail++;
-			head = tail - 1;
-		} else {
+		if (tail<=head) {
 			remove(arr[tail]);
 			tail++;
+		} else {
+			head++, tail++; 
 		}
 	}
 	cout << ans << endl;
